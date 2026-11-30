@@ -15,7 +15,7 @@
 
 > **Demo limitations:** Hosted on a free service without a persistent disk, so SQLite data may reset after a restart or redeployment. Gemini-powered verification and chat require a configured `GEMINI_API_KEY`.
 
-ProofPath AI 2.0 is a full-stack TypeScript web application built to help students discover scholarships, fellowships, internships, grants, and competitions while verifying claims against primary sources, computing deterministic eligibility intelligence, and managing applications end-to-end.
+ProofPath AI 3.0 is a full-stack TypeScript web application built to help students discover scholarships, fellowships, internships, grants, and competitions while verifying claims against primary sources, computing deterministic eligibility intelligence, and managing applications end-to-end.
 
 ## Architecture Overview
 
@@ -24,7 +24,7 @@ ProofPath AI 2.0 is a full-stack TypeScript web application built to help studen
 - **Database**: Persistent SQLite via `better-sqlite3` (`WAL` mode, foreign keys enforced, idempotent schema migrations in `server/db.ts`).
 - **AI Engine**: Server-side `@google/genai` (`gemini-4-hydrogen`) with Google Search grounding, URL Context inspection, multimodal PDF/image/screenshot analysis, bilingual (English & Bangla) context-aware advising, and AI usage telemetry logging (`server/ai.ts`).
 
-## ProofPath AI 2.0 Core Modules
+## ProofPath AI 3.0 Core Modules
 
 1. **Opportunity Intelligence Score (0–100)**: Transparent weighted scoring across Profile Completeness (30), Verified Match Coverage (30), Application Readiness (25), and Verification Hygiene (15), paired with a Personal Opportunity Radar, Deadline Intelligence (Urgent / Upcoming / Expired), and Personal Action Center.
 2. **Evidence Relationship Explorer & Audit History Comparison**: Interactive node-link graph tracing `Submission → Extracted Organization → Claim Nodes → Retrieved Evidence Sources → Verdict`, chronological Audit Timeline, and side-by-side comparison across saved verification reports.
