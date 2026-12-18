@@ -1,3 +1,5 @@
+> **Historical version:** This repository preserves an earlier ProofPath AI 3.0 product line. Current active development is maintained in [ProofPath AI — current repository](https://github.com/fahim1252375-maker/proofpath-ai-next-v19) on the `codex/v9-completion-20261208` branch. This notice does not imply that databases, deployments or release artifacts were migrated from this repository.
+
 <div align="center">
 
 <img src="./assets/brand/project-banner.svg" width="100%" alt="proofpath-ai project header" />
